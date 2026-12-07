@@ -1,51 +1,22 @@
-# Machine Learning — Practical Learning Portfolio
+# Machine Learning
 
-> Building machine learning foundations through implementation and experimentation.
+This repository contains my machine learning coursework, practical programs and experiments.
 
-![ML](https://img.shields.io/badge/Domain-Machine_Learning-blue)
-![Learning](https://img.shields.io/badge/Focus-Practical_Learning-green)
+I use it to understand how ML concepts work through implementation, rather than just studying the theory.
 
-## Overview
+## What I work on
 
-This repository documents my machine learning coursework, practical exercises, skill sessions and project-based learning.
-
-## Learning Focus
-
-- Understanding machine learning fundamentals
 - Data preparation and analysis
-- Model implementation and experimentation
-- Model evaluation and interpretation
-- Applying theoretical concepts through practical exercises
+- Machine learning algorithms
+- Model training and evaluation
+- Practical exercises and projects
 
-## Learning Workflow
+## Related coursework
 
-```mermaid
-flowchart LR
-    A[Understand] --> B[Prepare Data]
-    B --> C[Implement]
-    C --> D[Evaluate]
-    D --> E[Document]
-```
-
-## Repository Scope
-
-The repository serves as a collection of learning implementations rather than a single production ML application.
-
-## Related Learning
-
-[Trimester 4 Coursework](https://github.com/KAMTAM-PRIYANKA23/BTech-Trimester-4)
-
-[Deep Learning and Accelerated Computing](https://github.com/KAMTAM-PRIYANKA23/BTech-Trimester-5/tree/main/DLAC)
+- [Trimester 4](https://github.com/KAMTAM-PRIYANKA23/BTech-Trimester-4)
+- [Deep Learning with Accelerated Computing](https://github.com/KAMTAM-PRIYANKA23/BTech-Trimester-5/tree/main/DLAC)
 
 
 ---
 
-## Author
-
-**Kamtam Priyanka**
-
-B.Tech — Computer Science & Information Technology  
-KLH University
-
-[GitHub Portfolio](https://github.com/KAMTAM-PRIYANKA23) |
-[LinkedIn](https://www.linkedin.com/in/kamtam-priyanka-2682a6364/)
+[Kamtam Priyanka](https://github.com/KAMTAM-PRIYANKA23) | [LinkedIn](https://www.linkedin.com/in/kamtam-priyanka-2682a6364/)
